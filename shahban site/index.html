@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Shahban | BCA Student & Web Developer</title>
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2748e8">
+<link rel="canonical" href="https://YOURDOMAIN.COM/">
+<link rel="icon" href="photo.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Md Shahban | BCA Student & Web Developer">
+<meta property="og:description" content="BCA student and web developer from Azamgarh, Uttar Pradesh. Projects, skills, resume and contact details.">
+<meta property="og:url" content="https://YOURDOMAIN.COM/">
+<meta property="og:image" content="https://YOURDOMAIN.COM/photo.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="description" content="Md Shahban, BCA student at Shoolini University and web developer from Azamgarh, Uttar Pradesh. See projects, skills, resume and contact details.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Md Shahban","jobTitle":"Web Developer","email":"shahban630099@gmail.com","telephone":"+917003683963","address":{"@type":"PostalAddress","addressLocality":"Azamgarh","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"alumniOf":"Shoolini University","url":"https://YOURDOMAIN.COM/","image":"https://YOURDOMAIN.COM/photo.jpg","sameAs":["INSTAGRAM_LINK_YAHAN","FACEBOOK_LINK_YAHAN","LINKEDIN_LINK_YAHAN"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#d9e3f5;--card:#fff;--ink:#0f1b33;--muted:#5b667a;--brand:#2748e8;--brand2:#6a8bff;--line:#e2e7f1;--navy:#0b1630}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:linear-gradient(135deg,#dbe5f7,#c8d7f2,#e1e9f8,#cddaf3);background-size:300% 300%;animation:bg 22s ease infinite;color:var(--ink);line-height:1.7;overflow-x:hidden}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;background:var(--navy);display:grid;place-items:center;transition:opacity .6s,visibility .6s}
+#loader.done{opacity:0;visibility:hidden}
+.ld{position:relative;width:120px;height:120px}
+.ld img{position:absolute;inset:12px;width:96px;height:96px;border-radius:50%;object-fit:cover;animation:pulse 1.6s ease-in-out infinite}
+.ld::before{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid rgba(255,255,255,.15);border-top-color:var(--brand2);animation:spin 1s linear infinite}
+@keyframes bg{50%{background-position:100% 100%}}
+@keyframes drift{50%{transform:translate(46px,34px) scale(1.08)}}
+@keyframes pulse{50%{transform:scale(.93)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(207,220,243,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px}
+.logo{font-weight:800;font-size:20px;text-decoration:none;color:var(--ink)}
+.logo::after{content:".";color:var(--brand)}
+.links a{margin-left:28px;text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);position:relative;transition:color .2s}
+.links a::after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:0;background:var(--brand);transition:width .25s}
+.links a:hover{color:var(--ink)}.links a:hover::after{width:100%}
+.menu{display:none;background:var(--card);border:1px solid var(--line);color:var(--ink);padding:8px 16px;border-radius:10px;font:inherit;font-weight:600;font-size:14px}
+@media(max-width:760px){
+ .menu{display:block}
+ .links{display:none;position:absolute;top:100%;left:12px;right:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 20px;box-shadow:0 18px 40px rgba(15,27,51,.12)}
+ .links.open{display:block}.links a{display:block;margin:0;padding:13px 0;border-bottom:1px solid var(--line)}.links a:last-child{border:0}.links a::after{display:none}
+}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 24px 70px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.6;pointer-events:none;animation:drift 12s ease-in-out infinite}
+.b3{width:260px;height:260px;background:#9db8ff;top:40%;left:42%;animation-delay:-5s}
+.b1{width:420px;height:420px;background:#a9c1fb;top:-120px;right:-80px}
+.b2{width:320px;height:320px;background:#b9ccf7;animation-delay:-8s;bottom:-100px;left:-90px}
+.hero-in{position:relative;max-width:1120px;margin:auto;width:100%;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.hello{color:var(--brand);font-weight:600;font-size:17px;margin-bottom:10px}
+.hero h1{font-size:clamp(54px,9.5vw,112px);font-weight:800}
+.hero h1 span{color:var(--brand)}
+.role{margin-top:18px;font-size:clamp(18px,2.6vw,23px);color:var(--muted);min-height:1.7em;font-weight:500}
+.role b{color:var(--ink);font-weight:600}
+.role i{display:inline-block;width:2px;height:1.1em;background:var(--brand);vertical-align:-3px;margin-left:3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.btns{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{position:relative;overflow:hidden;display:inline-block;padding:14px 30px;border-radius:12px;text-decoration:none;font-weight:600;font-size:16px;border:1.5px solid var(--ink);color:var(--ink);background:none;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(39,72,232,.22)}
+.btn.fill::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.6s infinite}
+@keyframes shine{0%,55%{left:-70%}100%{left:130%}}
+.btn.fill{background:var(--brand);border-color:var(--brand);color:#fff}
+.photo-wrap{position:relative;width:min(380px,78vw);aspect-ratio:1;margin:auto}
+.photo-wrap::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,var(--brand),var(--brand2),#dbe5ff,var(--brand));animation:spin 14s linear infinite}
+.photo-wrap::after{content:"";position:absolute;inset:-5px;border-radius:50%;background:var(--bg)}
+.photo-wrap img{position:absolute;inset:0;z-index:2;width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 28px 60px rgba(15,27,51,.28);animation:halo 3.2s ease-in-out infinite}
+@keyframes halo{0%,100%{box-shadow:0 28px 60px rgba(15,27,51,.28),0 0 0 0 rgba(39,72,232,.4)}50%{box-shadow:0 28px 60px rgba(15,27,51,.28),0 0 0 28px rgba(39,72,232,0)}}
+.float{animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+@media(max-width:820px){.hero-in{grid-template-columns:1fr;text-align:center;gap:36px}.hero-in>div:first-child{order:2}.btns{justify-content:center}.hero{padding-top:104px}}
+/* hero entrance */
+.fx{opacity:0;transform:translateY(22px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.9s}.d2{animation-delay:1.05s}.d3{animation-delay:1.2s}.d4{animation-delay:1.35s}.d5{animation-delay:1.0s}
+@keyframes up{to{opacity:1;transform:none}}
+/* sections */
+section{max-width:1120px;margin:auto;padding:84px 24px}
+h2{font-size:clamp(32px,4.6vw,46px);font-weight:800;margin-bottom:34px;display:flex;align-items:center;gap:16px}
+h2::before{content:"";width:6px;height:36px;border-radius:4px;background:linear-gradient(var(--brand),var(--brand2))}
+.about p{max-width:760px;font-size:19px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips span{background:var(--card);border:1px solid var(--line);padding:11px 22px;border-radius:12px;font-weight:600;font-size:15px;box-shadow:0 2px 6px rgba(15,27,51,.04);transition:transform .2s,border-color .2s,box-shadow .2s}
+.chips span:hover{transform:translateY(-4px);border-color:var(--brand);box-shadow:0 12px 24px rgba(39,72,232,.14)}
+.lang{margin-top:20px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 4px 14px rgba(15,27,51,.05);transition:transform .15s,box-shadow .3s,border-color .3s;will-change:transform}
+.card:hover{border-color:var(--brand2);box-shadow:0 22px 44px rgba(39,72,232,.16)}
+.card h3{font-size:23px;margin-bottom:12px;font-weight:700}
+.card p{color:var(--muted);font-size:16px}
+.secp{max-width:820px;font-size:18px;color:var(--muted);margin-bottom:28px}
+.sub{font-size:26px;font-weight:700;margin-bottom:12px}
+.grid2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.edu{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--brand);border-radius:16px;padding:24px 28px;max-width:680px;box-shadow:0 4px 14px rgba(15,27,51,.05)}
+.edu h3{font-size:26px}.edu p{color:var(--muted)}
+.band{background:var(--navy);color:#fff;max-width:none;padding:0}
+.band section{padding:80px 24px}
+.band h2{color:#fff}
+.rtext{max-width:640px;margin-bottom:28px;color:#b8c3dc;font-size:19px}
+.band .btn.fill{background:#fff;color:var(--navy);border-color:#fff}
+.contact-in{display:grid;grid-template-columns:1fr 1.3fr;gap:40px}
+@media(max-width:820px){.contact-in{grid-template-columns:1fr}}
+.info p{margin-bottom:20px;color:var(--muted);font-size:15px}
+.info a:not(.btn),.info span{color:var(--ink);font-size:19px;font-weight:600;text-decoration:none}
+.info a:not(.btn):hover{color:var(--brand)}
+form{background:var(--card);padding:30px;border-radius:20px;border:1px solid var(--line);box-shadow:0 18px 44px rgba(15,27,51,.08)}
+label{display:block;font-size:14px;font-weight:600;margin:16px 0 7px}
+input,textarea{width:100%;padding:14px 15px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--ink);font:inherit;font-size:16px;transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(39,72,232,.14);background:#fff}
+a:focus-visible,.btn:focus-visible,.menu:focus-visible{outline:3px solid var(--brand2);outline-offset:3px}
+textarea{min-height:130px;resize:vertical}
+form .btn{margin-top:22px;width:100%;cursor:pointer}
+.hp{position:absolute;left:-9999px}
+#status{margin-top:14px;min-height:24px;font-weight:600}
+.ok{color:#14803c}.err{color:#c0262d}
+footer{background:var(--navy);color:#b8c3dc;text-align:center;padding:44px 24px 34px}
+footer em{font-style:normal;font-size:24px;font-weight:700;color:#fff;display:block;margin-bottom:6px}
+.social{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0 24px}
+.social a{border:1px solid rgba(255,255,255,.3);color:#fff;padding:10px 24px;border-radius:12px;text-decoration:none;font-weight:500;transition:background .2s,transform .2s,border-color .2s}
+.social a:hover{background:var(--brand);border-color:var(--brand);transform:translateY(-3px)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.note a,.legal a{text-decoration:underline}
+.legal{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-bottom:14px;font-size:14px}
+.legal a:hover{color:#fff}
+/* side photo */
+.mini{position:fixed;top:84px;right:18px;width:124px;height:124px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 10px 30px rgba(15,27,51,.3),0 0 0 2px var(--brand);z-index:40;opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .35s,transform .35s}
+.mini.show{opacity:1;transform:none;pointer-events:auto;animation:mp 2.6s ease-in-out infinite}
+@keyframes mp{0%,100%{box-shadow:0 10px 30px rgba(15,27,51,.3),0 0 0 2px var(--brand),0 0 0 2px rgba(39,72,232,.5)}50%{box-shadow:0 10px 30px rgba(15,27,51,.3),0 0 0 2px var(--brand),0 0 0 16px rgba(39,72,232,0)}}
+.mini.show:hover{transform:scale(1.06)}
+@media(max-width:760px){.mini{width:92px;height:92px;top:76px;right:12px;border-width:3px}}
+/* extra animation */
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand2));z-index:150}
+.rv h2::before{transform:scaleY(0);transform-origin:top;transition:transform .8s .25s}
+.rv.in h2::before{transform:none}
+.rv:not(.in) .card,.rv:not(.in) .chips span,.rv:not(.in) .edu,.rv:not(.in) .info p,.rv:not(.in) form{opacity:0}
+.rv.in .card,.rv.in .chips span,.rv.in .edu,.rv.in .info p,.rv.in form{animation:pop .8s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*.12s + .15s)}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.96)}}
+.chips span:nth-child(odd){animation-name:pop}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.fx{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="loader"><div class="ld"><img src="photo.jpg" alt=""></div></div>
+
+<header id="hd"><nav>
+<a class="logo" href="#top">Md Shahban</a>
+<button class="menu" id="menu" aria-label="Menu">Menu</button>
+<div class="links" id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
+</nav></header>
+
+<div class="hero" id="top"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="hero-in">
+<div>
+<p class="hello fx d1">Hello, I am</p>
+<h1 class="fx d2">Md<br><span>Shahban</span></h1>
+<p class="role fx d3"><b id="typed"></b><i></i></p>
+<div class="btns fx d4">
+<a class="btn fill" href="#contact">Contact me</a>
+<a class="btn" href="resume.jpg" download="Md-Shahban-Resume.jpg">Download resume</a>
+</div></div>
+<div class="fx d5"><div class="photo-wrap float"><img src="photo.jpg" alt="Photo of Md Shahban"></div></div>
+</div></div>
+
+<section id="about" class="about rv">
+<h2>About me</h2>
+<p>Hi, I am Md Shahban, a passionate BCA student at Shoolini University. I love web development and always eager to learn new technologies. My goal is to become a professional web developer and build innovative web applications for the future.</p>
+</section>
+
+<section id="skills" class="rv" style="padding-top:20px">
+<h2>Skills</h2>
+<div class="chips">
+<span>HTML, CSS, JavaScript</span><span>React js &amp; Next.js</span><span>Python (Basics)</span><span>Problem Solving</span><span>Data Structures &amp; Algorithms</span><span>Communication</span>
+</div>
+<p class="lang">Languages: Hindi, English</p>
+</section>
+
+<section id="exploring" class="rv" style="padding-top:20px">
+<h2>Currently Exploring &amp; Building</h2>
+<p class="secp">Technology never stops evolving, and neither do I. Alongside my Bachelor of Computer Applications (BCA) studies, I dedicate time every day to sharpening my development skills and learning how modern web applications work under the hood. Right now, my focus is on bridging the gap between clean frontend design and reliable backend functionality.</p>
+<div class="grid grid2">
+<div class="card"><h3>Advanced JavaScript &amp; Modern Logic</h3><p>Diving deeper into asynchronous JavaScript, DOM manipulation, and writing cleaner, more maintainable code for interactive user experiences.</p></div>
+<div class="card"><h3>Backend &amp; Database Integration</h3><p>Working with tools like Supabase to build full-stack features, including user authentication, real-time databases, and secure data handling.</p></div>
+<div class="card"><h3>AI-Powered Development Workflows</h3><p>Exploring how to combine modern AI tools with core coding fundamentals to prototype faster, debug smarter, and deliver high-quality websites in less time.</p></div>
+<div class="card"><h3>Performance &amp; Responsive UI/UX</h3><p>Learning best practices for fast-loading pages, smooth animations, and layouts that feel effortless on every screen size.</p></div>
+</div>
+</section>
+
+<section id="projects" class="rv">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Medicine Stock Tracker</h3><p>A web application to track medicine inventory, manage stock records, and monitor expiry details.</p></div>
+<div class="card"><h3>Common Service Centre</h3><p>A custom website built for a Common Service Center (CSC) to manage digital citizen services and applications.</p></div>
+<div class="card"><h3>Media Editing Studio</h3><p>A showcase platform for professional video editing, photo retouching, and digital content creation.</p></div>
+</div>
+</section>
+
+<section id="available" class="rv" style="padding-top:20px">
+<h2>🟢 Available for Freelance, Remote Internships &amp; Entry-Level Roles</h2>
+<h3 class="sub">Let’s Work Together</h3>
+<p class="secp">I am currently open to new opportunities and ready to contribute to real-world projects. Whether you are a business looking to launch a clean, fast website or a tech team searching for a dedicated, quick-learning web developer, I’d love to connect.</p>
+<div class="grid">
+<div class="card"><h3>Freelance Projects</h3><p>Custom business websites, personal portfolios, and high-converting landing pages.</p></div>
+<div class="card"><h3>Remote Internships</h3><p>Looking to collaborate with experienced teams, learn industry best practices, and add value from day one.</p></div>
+<div class="card"><h3>Remote Entry-Level Jobs</h3><p>Ready to take on frontend and web development responsibilities in a remote-first environment.</p></div>
+</div>
+<p class="secp" style="margin-top:28px">Have a project or role in mind? Drop me a message. I’m quick to respond and always ready to get started.</p>
+</section>
+
+<section id="education" class="rv" style="padding-top:20px">
+<h2>Education</h2>
+<div class="edu"><h3>Shoolini University</h3><p>Bachelor of Computer Application (BCA), 2026 to 2029</p></div>
+</section>
+
+<div class="band"><section id="resume" class="rv">
+<h2>Resume</h2>
+<p class="rtext">My complete details in one page. You can download it and view it anytime.</p>
+<a class="btn fill" href="resume.jpg" download="Md-Shahban-Resume.jpg">Download resume</a>
+</section></div>
+
+<section id="contact" class="rv">
+<h2>Contact me</h2>
+<div class="contact-in">
+<div class="info">
+<p>Phone<br><a href="tel:+917003683963">7003 683 963</a></p>
+<p>Email<br><a href="mailto:shahban630099@gmail.com">shahban630099@gmail.com</a></p>
+<p>Location<br><span>Azamgarh, Uttar Pradesh, India</span></p>
+<a class="btn fill" href="https://wa.me/917003683963?text=Hello%20Shahban" target="_blank" rel="noopener">Message on WhatsApp</a>
+</div>
+<form id="cform">
+<label for="name">Your name</label><input id="name" required maxlength="80">
+<label for="contactinfo">Your phone or email</label><input id="contactinfo" required maxlength="120">
+<label for="msg">Message</label><textarea id="msg" required maxlength="1500"></textarea>
+<p class="note">By sending this message you agree to the <a href="privacy.html">Privacy Policy</a>.</p>
+<input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn fill" type="submit" id="send">Send message</button>
+<div id="status" role="status"></div>
+</form>
+</div>
+</section>
+
+<footer><em>Dream Big &bull; Code Bigger</em>
+<div class="social"><a href="https://www.instagram.com/mdshahban___0099?dmpr=bmw3Zmk0YXVpemhp" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/share/1CQRgBQKAr/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/in/md-shahban-2a95b3454?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Disclaimer</a></div>
+&copy; <span id="yr"></span> Md Shahban</footer>
+
+<a href="#top" aria-label="Back to top"><img class="mini" id="mini" src="photo.jpg" alt="Md Shahban"></a>
+
+<script>
+const $ = id => document.getElementById(id);
+$("yr").textContent = new Date().getFullYear();
+const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+// loader
+const hideLoader = () => $("loader").classList.add("done");
+addEventListener("load", () => setTimeout(hideLoader, 600));
+setTimeout(hideLoader, 3000);
+
+// header + side photo + mobile menu
+addEventListener("scroll", () => { $("bar").style.width = (scrollY / (document.documentElement.scrollHeight - innerHeight) * 100) + "%"; $("hd").classList.toggle("solid", scrollY > 40); $("mini").classList.toggle("show", scrollY > innerHeight * 0.55); }, {passive:true});
+$("menu").onclick = () => $("links").classList.toggle("open");
+$("links").onclick = () => $("links").classList.remove("open");
+
+// typing text
+const words = ["BCA Student", "Web Developer Enthusiast", "React & Next.js Learner"];
+let wi = 0, ci = 0, del = false;
+function type(){
+  const w = words[wi];
+  if (still) { $("typed").textContent = words[1]; return; }
+  $("typed").textContent = w.slice(0, ci);
+  if (!del && ci === w.length) { del = true; return setTimeout(type, 1400); }
+  if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; }
+  ci += del ? -1 : 1;
+  setTimeout(type, del ? 40 : 85);
+}
+setTimeout(type, 1300);
+
+document.querySelectorAll(".card,.chips span,.info p").forEach((el,i,all)=>{ el.style.setProperty("--i", [...el.parentNode.children].indexOf(el)); });
+// scroll reveal
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+// card tilt (mouse wale device pe)
+if (matchMedia("(hover:hover) and (pointer:fine)").matches && !still) {
+  document.querySelectorAll(".card").forEach(c => {
+    c.addEventListener("mousemove", e => {
+      const r = c.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+      c.style.transform = `perspective(700px) rotateY(${px * 8}deg) rotateX(${-py * 8}deg) translateY(-4px)`;
+    });
+    c.addEventListener("mouseleave", () => c.style.transform = "");
+  });
+}
+
+// contact form -> Supabase
+const form = $("cform"), st = $("status"), btn = $("send");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if ($("website").value) return;
+  btn.disabled = true; st.className = ""; st.textContent = "Sending...";
+  try {
+    const r = await fetch("https://formspree.io/f/xoewjbrp", {
+      method: "POST",
+      headers: {"Accept":"application/json","Content-Type":"application/json"},
+      body: JSON.stringify({name:$("name").value.trim(), contact:$("contactinfo").value.trim(), message:$("msg").value.trim(), _subject:"New message from your website"})
+    });
+    if (!r.ok) throw new Error(r.status);
+    st.className = "ok"; st.textContent = "Message sent. I will reply soon.";
+    form.reset();
+  } catch (err) {
+    st.className = "err"; st.textContent = "Message not sent. Please use WhatsApp or call 7003 683 963.";
+  }
+  btn.disabled = false;
+});
+</script>
+<script>
+const X_LINK = "https://x.com/mdshahban0099";
+const social = document.querySelector(".social");
+if (social) {
+  const a = document.createElement("a");
+  a.href = X_LINK;
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.textContent = "X (Twitter)";
+  social.appendChild(a);
+}
+</script>
+<style>
+.social{row-gap:78px;padding-top:70px}
+.social a{position:relative;overflow:visible;animation:teddyFloat 3.4s ease-in-out infinite}
+.social a:nth-child(2){animation-delay:-.8s}
+.social a:nth-child(3){animation-delay:-1.6s}
+.social a:nth-child(4){animation-delay:-2.4s}
+@keyframes teddyFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.teddy{position:absolute;left:50%;bottom:100%;margin-bottom:-14px;width:62px;margin-left:-31px;pointer-events:none;transform-origin:50% 100%;animation:teddyTilt 3.4s ease-in-out infinite}
+.teddy svg{display:block;width:100%;height:auto}
+.teddy-tag{position:absolute;left:50%;bottom:100%;margin-bottom:34px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#0f1b33;font-size:11.5px;font-weight:700;padding:4px 11px;border-radius:20px;box-shadow:0 4px 12px rgba(0,0,0,.25);pointer-events:none}
+.teddy-tag::after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:#fff}
+@keyframes teddyTilt{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.social a,.teddy{animation:none!important}}
+</style>
+<script>
+// ===== Teddy bear on social buttons =====
+const TEDDY_TEXT = "click me";   // bear ke upar jo likhna hai wo yahan badlo
+document.addEventListener("DOMContentLoaded", function () {
+  const bear = '<svg viewBox="0 0 64 58" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
+    + '<ellipse cx="32" cy="48" rx="17" ry="10" fill="#a8672f"/>'
+    + '<circle cx="14" cy="11" r="8" fill="#a8672f"/><circle cx="14" cy="11" r="4.2" fill="#f2b9a0"/>'
+    + '<circle cx="50" cy="11" r="8" fill="#a8672f"/><circle cx="50" cy="11" r="4.2" fill="#f2b9a0"/>'
+    + '<circle cx="32" cy="26" r="19" fill="#c27c3d"/>'
+    + '<ellipse cx="32" cy="32" rx="9" ry="7" fill="#efcfa6"/>'
+    + '<ellipse cx="32" cy="29" rx="3.2" ry="2.3" fill="#3a2210"/>'
+    + '<circle cx="24.5" cy="22" r="2.4" fill="#3a2210"/><circle cx="39.5" cy="22" r="2.4" fill="#3a2210"/>'
+    + '<circle cx="25.2" cy="21.2" r=".8" fill="#fff"/><circle cx="40.2" cy="21.2" r=".8" fill="#fff"/>'
+    + '<path d="M28 34.5q4 3.5 8 0" stroke="#3a2210" stroke-width="1.5" fill="none" stroke-linecap="round"/>'
+    + '<circle cx="20" cy="30" r="3" fill="#f2a58e" opacity=".6"/><circle cx="44" cy="30" r="3" fill="#f2a58e" opacity=".6"/>'
+    + '<ellipse cx="13" cy="50" rx="7.5" ry="6" fill="#c27c3d"/><ellipse cx="51" cy="50" rx="7.5" ry="6" fill="#c27c3d"/>'
+    + '<circle cx="11" cy="51" r="1.2" fill="#efcfa6"/><circle cx="14" cy="52" r="1.2" fill="#efcfa6"/><circle cx="49" cy="52" r="1.2" fill="#efcfa6"/><circle cx="52" cy="51" r="1.2" fill="#efcfa6"/>'
+    + '</svg>';
+  document.querySelectorAll(".social a").forEach(function (a) {
+    const t = document.createElement("span");
+    t.className = "teddy-tag";
+    t.textContent = TEDDY_TEXT;
+    const b = document.createElement("span");
+    b.className = "teddy";
+    b.innerHTML = bear;
+    a.appendChild(t);
+    a.appendChild(b);
+  });
+});
+</script>
+<script>
+// ===== Phone / Email check (contact form) =====
+(function () {
+  var form = document.getElementById("cform");
+  var box  = document.getElementById("contactinfo");
+  var st   = document.getElementById("status");
+  if (!form || !box || !st) return;
+
+  function check(value) {
+    var v = value.trim();
+    if (!v) return "Please enter your phone number or email id.";
+    if (/[@A-Za-z]/.test(v)) {
+      var okEmail = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(v);
+      return okEmail ? "" : "Please correct your email id (example: name@gmail.com).";
+    }
+    var num = v.replace(/[\s-]/g, "").replace(/^\+91/, "");
+    return /^\d{10}$/.test(num) ? "" : "Please correct your phone number (it must be exactly 10 digits).";
+  }
+
+  document.addEventListener("submit", function (e) {
+    if (e.target !== form) return;
+    var msg = check(box.value);
+    if (msg) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      st.className = "err";
+      st.textContent = msg;
+      box.style.borderColor = "#c0262d";
+      box.style.boxShadow = "0 0 0 4px rgba(192,38,45,.15)";
+      box.focus();
+    }
+  }, true);
+
+  box.addEventListener("input", function () {
+    box.style.borderColor = "";
+    box.style.boxShadow = "";
+    if (/^Please (correct|enter)/.test(st.textContent)) { st.textContent = ""; st.className = ""; }
+  });
+})();
+</script>
+</body>
+</html>
